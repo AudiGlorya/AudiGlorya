@@ -1,4 +1,4 @@
-# Glorya Audi
+# Glorya Audi Mac Capaggar.
 ### Software Engineering | Artificial Intelligence | Machine Learning | Data Analytics
 
 I build software solutions, explore intelligent systems, and use data to understand and solve real-world problems.
